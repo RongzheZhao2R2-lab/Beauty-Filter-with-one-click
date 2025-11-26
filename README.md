@@ -1,20 +1,20 @@
 <div align="center">
 
 
-<img width="1408" height="768" alt="generated-image-1758293106769" src="https://github.com/user-attachments/assets/85f125f5-2495-40f7-ada5-0905f5d05afc" />
 
 
-# 🍌 BananaFace：Your Pocket Stylist｜你的随身造型师
+
+# 🍌 BananaFace：Your Pocket Stylist
 
 
 <img width="1723" height="1381" alt="Group 386" src="https://github.com/user-attachments/assets/eda5b74e-0305-4f6d-961e-0e178131ef26" />
 
 
 
-## 开源捏脸神器｜🍌 BananaFace｜香蕉造型师｜ZHO
+## Open-Source Face Customization Tool｜🍌 BananaFace｜Banana Stylist
 
 
-### 选择永远比填空更适合人类！高人物一致性，轻松捏脸/美容，呈现大师造型/肖像！
+### Choosing is always more suitable for humans than filling in the blanks! With high character consistency, effortless face shaping/beauty enhancement, and the presentation of master-level styles/portraits!
 
 
 
@@ -26,9 +26,9 @@
 <img width="1427" height="1315" alt="screenshot-20250919-200233" src="https://github.com/user-attachments/assets/1154fca7-e71f-45ca-b9f4-f4060d7c9a1d" />
 
 
-## 2 种模式：文生图、图生图
+## 2 Modes: Text-to-Image, Image-to-Image
 
-## 4 大类 44 项专业参数可选
+## 4 major categories with 44 selectable professional parameters
 
 </div>
 
@@ -55,39 +55,6 @@ View your app in AI Studio: https://ai.studio/apps/drive/1lGVhGS4MiVhq5TMMUQ3oB7
 3. Run the app:
    `npm run dev`
 
-
-
-## 更新日志
-
-- 20250920
-
-  更新 Slogan
-
-- 20250919
-  
-  创建项目，双模式，4 大类 44 种专业参数
-  
-
-## Stars 
-
-[![Star History Chart](https://api.star-history.com/svg?repos=ZHO-ZHO-ZHO/BananaFace&type=Date)](https://star-history.com/#ZHO-ZHO-ZHO/BananaFace&Date)
-
-
-## 关于我 | About me
-
-📬 **联系我**：
-- 邮箱：zhozho3965@gmail.com
-  
-
-🔗 **社交媒体**：
-- 个人页：[-Zho-](https://jike.city/zho)
-- Bilibili：[我的B站主页](https://space.bilibili.com/484366804)
-- X（Twitter）：[我的Twitter](https://twitter.com/ZHO_ZHO_ZHO)
-- 小红书：[我的小红书主页](https://www.xiaohongshu.com/user/profile/63f11530000000001001e0c8?xhsshare=CopyLink&appuid=63f11530000000001001e0c8&apptime=1690528872)
-
-💡 **支持我**：
-- B站：[B站充电](https://space.bilibili.com/484366804)
-- 爱发电：[为我充电](https://afdian.com/a/ZHOZHO)
 
 
 ## Credits
